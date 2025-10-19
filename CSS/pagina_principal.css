@@ -1,0 +1,558 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #1e7e34;
+    color: white;
+    padding: 15px 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h1 {
+    font-size: 22px;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.search-bar {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 450px;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px 0 0 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-bar button {
+    background-color: #ffc107;
+    color: #333;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #ffb300;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-link img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.icon-link:hover img {
+    transform: scale(1.15);
+    filter: brightness(1.2);
+}
+
+.login-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    border: 1px solid white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.login-link:hover {
+    background-color: white;
+    color: #1e7e34;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .search-bar {
+        width: 100%;
+    }
+
+    .header-icons {
+        justify-content: center;
+    }
+
+    .login-link {
+        margin-top: 5px;
+    }
+}
+
+.logo h1 {
+    margin: 0;
+}
+
+.search-bar {
+    display: flex;
+
+}
+
+.search-bar input {
+    padding: 10px;
+    font-size: 16px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    background-color: #ffc107;
+    border: none;
+    cursor: pointer;
+}
+
+.user-options a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav {
+    background-color: #f1f1f1;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+main .container {
+    padding: 20px 0;
+}
+
+.carousel {
+    position: relative;
+    max-width: 100%;
+    margin: auto;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.carousel-inner {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-item {
+    min-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 20px;
+}
+
+.carousel-item img {
+    max-width: 400px; /* Ajusta el tamaño máximo deseado */
+    height: auto; /* Mantiene la proporción de la imagen */
+    margin: 0 auto; /* Centra las imágenes horizontalmente */
+}
+
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.carousel-control.prev {
+    left: 10px;
+}
+
+.carousel-control.next {
+    right: 10px;
+}
+
+footer {
+    background-color: #28a745;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Estilo para el botón Añadir al carrito */
+.product button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.product button:hover:hover {
+    background-color: #218838;
+    transform: translateY(-3px);
+}
+
+.product button:active {
+    background-color: #1e7e34;
+    transform: translateY(0);
+}
+
+
+.recommended {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.recommended h2 {
+    margin-bottom: 10px;
+}
+
+.blue-container {
+    background-color: #1e7e34;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.mosaic {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Permite que las imágenes se ajusten a varias filas si es necesario */
+}
+
+.photo-container {
+    border: 2px solid #1e7e34;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.photo-container:hover {
+    transform: scale(1.05); /* Efecto de zoom al pasar el mouse */
+}
+
+.photo-container img {
+    width: 170px; /* Ajusta el tamaño según necesites */
+    height: auto; /* Mantiene la proporción de la imagen */
+    display: block;
+}
+
+.photo-title {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.about-us {
+    max-width: 1000px;          /* ✅ En lugar de ancho fijo */
+    width: 90%;                 /* ✅ Se adapta al tamaño de pantalla */
+    background-color: #1e7e34;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 40px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.about-us img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    flex-shrink: 0; /* ✅ Evita que la imagen se deforme */
+}
+
+.about-us div {
+    max-width: 60%;
+}
+
+.about-us h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.about-us p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+.product button {
+    background-color: #fff;
+    color: #1e7e34;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.product button:hover {
+    background-color: #e8f5e9;
+    transform: translateY(-3px);
+}
+
+/* 🔹 Ajustes responsive */
+@media (max-width: 768px) {
+    .about-us {
+        flex-direction: column;
+        text-align: center;
+        height: auto; /* ✅ Elimina el alto fijo */
+    }
+
+    .about-us div {
+        max-width: 100%;
+    }
+
+    .about-us img {
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    .product button {
+        margin-top: 10px;
+    }
+}
+
+
+.categories-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.category-item {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.category-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.category-item span {
+    display: block;
+    font-size: 16px;
+    color: #333;
+}
+
+
+.move-text{
+    position: relative;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+
+.move-car{
+    position: relative;
+    margin-left: auto;
+    left: -2%;
+    transform: translate(0, -100%);
+    flex-wrap: wrap;
+}
+
+
+.move-usuario{
+    position: relative;
+    margin-left: 93%;
+    top: -50px;
+    flex-wrap: wrap;
+
+}
+
+
+
+.categories-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.category-item {
+    text-align: center;
+    padding: 40px 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+/* 🔥 Efecto al pasar el cursor */
+.category-item:hover {
+    background-color: #1e7e34;     
+    color: #fff;                    
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); 
+    transform: translateY(-5px);
+}
+
+/* ✨ Efecto de resplandor verde */
+.category-item:hover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 10px;
+    box-shadow: 0 0 15px 3px rgba(30, 126, 52, 0.6);
+    z-index: -1;
+    transition: all 0.3s ease;
+}
+
+
+.mission-vision-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.mission, .vision {
+    flex: 1 1 45%;
+    background-color: #ffffff;
+    border: 2px solid #1e7e34;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mission:hover, .vision:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(30, 126, 52, 0.3);
+}
+
+.mission h2, .vision h2 {
+    color: #1e7e34;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.mission p, .vision p {
+    color: #333;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+
+.brand-bar {
+    background-color: #f8f9fa;
+    padding: 15px 0;
+    border-top: 2px solid #e0e0e0;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.brand-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* ✅ permite que bajen si no caben */
+    gap: 25px;       /* ✅ separación uniforme */
+}
+
+.brand-container img {
+    width: 80px;
+    height: auto;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+.brand-container img:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+    opacity: 1;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .brand-container {
+        gap: 15px;
+    }
+
+    .brand-container img {
+        width: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand-container img {
+        width: 50px;
+    }
+}
